@@ -7,13 +7,13 @@ I'm a recently graduated ICT engineer (Metropolia UAS, 2026) specializing in web
 - **Frontend:** JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS
 - **Backend:** Node.js, Express.js, Prisma
 - **Database:** PostgreSQL (Neon)
-- **Tools:** Git
+- **Tools:** Git, Claude Code
 
 ## I also have experienced with
 
 - **Languages:** Python, Java, Kotlin
 - **Databases:** MongoDB, MariaDB, Firestore
-- **Tools:** Figma, Playwright
+- **Tools:** Figma, Playwright, GitHub Copilot, ChatGPT
   
 ## Featured projects
 
