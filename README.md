@@ -1,1 +1,27 @@
+I'm a recently graduated ICT engineer (Metropolia UAS, 2026) specializing in web application development. I enjoy building full-stack applications and I'm interested in a wide range of IT work, from UI/UX design to development and user support.
 
+📍 Espoo, Finland
+
+## My main tech stack
+
+- **Frontend:** JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js, Prisma
+- **Database:** PostgreSQL (Neon)
+- **Tools:** Git
+
+## I also have experienced with
+
+- **Languages:** Python, Java, Kotlin
+- **Databases:** MongoDB, MariaDB, Firestore
+- **Tools:** Figma, Playwright
+  
+## Featured projects
+
+- **[Verkkokurssien Resursointilaskuri](https://github.com/aliisaro/Verkkokurssien-Resursointilaskuri)**: My bachelor's thesis. A full-stack web app that replaced an Excel-based tool for estimating teachers' workload on online courses at Metropolia. Built solo with React, TypeScript, Tailwind CSS, Express, Prisma ORM, and PostgreSQL.
+- **[Palate](https://github.com/aliisaro/Recipe-Sharing-Website)**: MERN-stack recipe sharing website with authentication, ratings, favourites and search.
+- **[Lost and Found App](https://github.com/aliisaro/LostAndFoundApp)**: Android app built with Kotlin and Jetpack Compose. Features maps, geolocation, camera and Firebase.
+
+## Contact
+
+📧 aliisarokala@protonmail.com
+💼 [LinkedIn](https://www.linkedin.com/in/aliisa-rokala-2914a1423)
