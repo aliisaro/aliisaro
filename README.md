@@ -1,4 +1,4 @@
-I'm a recently graduated ICT engineer (Metropolia UAS, 2026) specializing in web application development. I enjoy building full-stack applications and I'm interested in a wide range of IT work, from UI/UX design to development and user support.
+I'm a recently graduated ICT engineer (Metropolia UAS, 2026) specializing in web application development. I enjoy building full-stack applications, with a particular interest in frontend development. I'm interested in a wide range of IT work, from UI/UX design to development and user support.
 
 📍 Espoo, Finland
 
