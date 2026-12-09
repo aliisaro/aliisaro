@@ -4,15 +4,17 @@ I'm a recently graduated ICT engineer (Metropolia UAS, 2026) specializing in web
 
 ## My main tech stack
 
-- **Frontend:** JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS
+- **Frontend:** JavaScript, TypeScript, React, HTML, CSS
 - **Backend:** Node.js, Express.js, Prisma
 - **Database:** PostgreSQL (Neon)
 - **Tools:** Git, Claude Code
 
 ## I also have experienced with
 
+
+- **Frameworks:** Next.jsm Tailwind CSS
 - **Languages:** Python, Java, Kotlin
-- **Databases:** MongoDB, MariaDB, Firestore
+- **Databases:** MongoDB, MariaDB, Firebase
 - **Tools:** Figma, Playwright, GitHub Copilot, ChatGPT
   
 ## Featured projects
