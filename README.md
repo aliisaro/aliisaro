@@ -19,7 +19,7 @@ I'm a recently graduated ICT engineer (Metropolia UAS, 2026) specializing in web
   
 ## Featured projects
 
-- **[Verkkokurssien Resursointilaskuri](https://github.com/aliisaro/Verkkokurssien-Resursointilaskuri)**: My bachelor's thesis. A full-stack web app that replaced an Excel-based tool for estimating teachers' workload on online courses at Metropolia. Built solo with React, TypeScript, Tailwind CSS, Express, Prisma ORM, and PostgreSQL.
+- **[Verkkokurssien Resursointilaskuri](https://github.com/aliisaro/Verkkokurssien-Resursointilaskuri)**: My bachelor's thesis. A full-stack web app that replaced an Excel-based tool for estimating teachers' workload on online courses at Metropolia. Built solo with React, TypeScript, Tailwind CSS, Express, Prisma, and PostgreSQL.
 - **[Palate](https://github.com/aliisaro/Recipe-Sharing-Website)**: MERN-stack recipe sharing website with authentication, ratings, favourites and search.
 - **[Lost and Found App](https://github.com/aliisaro/LostAndFoundApp)**: Android app built with Kotlin and Jetpack Compose. Features maps, geolocation, camera and Firebase.
 
